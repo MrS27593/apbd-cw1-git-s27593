@@ -1,1 +1,2 @@
 #Moj pierwszy projekt
+# MyNewRepo
